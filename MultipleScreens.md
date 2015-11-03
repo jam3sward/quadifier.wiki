@@ -19,10 +19,10 @@ Left, Front, Right, Floor
 
 The Unity window is run in full-screen at 5120x1280 pixels, to cover the entire display. The window is divided into four equally sized regions of 1280x1280 pixels, one for each screen. Again, these are laid out side to side as shown below:
 
-(TODO: missing image)
+![Unity Viewport Layout](https://github.com/jam3sward/quadifier/wiki/images/unity_viewport.jpg)
 
 When displayed on the projectors, the end result looks like this (note the double-image due to this photo being taken in stereo mode):
 
-(TODO: missing image)
+![CAVE Display](https://github.com/jam3sward/quadifier/wiki/images/on_the_cube.jpg)
 
 This is accomplished using the Quadifier.js script in Unity. This reads an XML configuration file called settings.xml, which describes the size and position of each screen. The configuration file is described in more detail [[here|ConfigurationFiles]] .
