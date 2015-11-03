@@ -9,7 +9,7 @@ The easiest way to create a suitable file is to edit one of the existing example
 
 The XML editor makes it easy to edit the parameters for each projection screen:
 
-  [http://quadifier.googlecode.com/svn/images/xml_editing.jpg]
+![XML Editing](https://github.com/jam3sward/quadifier/wiki/images/xml_editing.jpg)
 
 Here is a brief description of the file contents:
   * **screens**: collection of projection screens (see below)
